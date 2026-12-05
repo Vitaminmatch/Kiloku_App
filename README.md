@@ -2,6 +2,11 @@
 # 設計ドキュメント
 [要件定義・基本設計・詳細設計の一覧_Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1tH8EW9ZaqwOhG7cyJ-LCVs0SgPWo8W3fV_sYzdJRtAo/edit?usp=sharing)
 # 機能一覧
+#サイトイメージ
+[アプリ画面]
+
+# サイトURL
+https://headache-tracker-app.vercel.app/dashboard
 
 -ユーザー認証機能
 
