@@ -1,31 +1,27 @@
 # https://github.com/Vitaminmatch/Kiloku_App
 # 設計ドキュメント
 [要件定義・基本設計・詳細設計の一覧_Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1tH8EW9ZaqwOhG7cyJ-LCVs0SgPWo8W3fV_sYzdJRtAo/edit?usp=sharing)
-# 機能一覧
 #サイトイメージ
 [アプリ画面](https://github.com/Vitaminmatch/Kiloku_App/blob/1dd2641089b4906810f993e7fb4d925ed3730d7a/docs/%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%BB%E5%83%8F.png?raw-true).
 
 # サイトURL
 https://headache-tracker-app.vercel.app/dashboard
+# 使用技術
+# 設計ドキュメント
+https://docs.google.com/spreadsheets/d/1tH8EW9ZaqwOhG7cyJ-LCVs0SgPWo8W3fV_sYzdJRtAo/edit?usp=sharing
 
+詳細設計時のワイヤーフレーム、ER図、ワークフロー図の画像はdocs ディレクトリに格納しています。
+
+#機能一覧
 -ユーザー認証機能
-
 -ユーザー情報管理機能
-
-
 -頭痛記録保存機能
-
-
 -頭痛記録取得機能
-
-
 -頭痛記録更新・削除機能
-
-
 -気圧データ自動取得機能
-
-
 -気圧データ保存機能
-
-
 -頭痛発生パターン可視化機能
+
+#テスト・修正の設計及び実施書
+#アプリの改善案
+#備考
