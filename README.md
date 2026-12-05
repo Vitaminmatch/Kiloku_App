@@ -17,11 +17,17 @@ https://docs.google.com/spreadsheets/d/1tH8EW9ZaqwOhG7cyJ-LCVs0SgPWo8W3fV_sYzdJR
 -ユーザー認証機能
 
 -ユーザー情報管理機能
+
 -頭痛記録保存機能
+
 -頭痛記録取得機能
+
 -頭痛記録更新・削除機能
+
 -気圧データ自動取得機能
+
 -気圧データ保存機能
+
 -頭痛発生パターン可視化機能
 
 #テスト・修正の設計及び実施書
