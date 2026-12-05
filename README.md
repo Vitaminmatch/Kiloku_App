@@ -14,6 +14,7 @@ https://docs.google.com/spreadsheets/d/1tH8EW9ZaqwOhG7cyJ-LCVs0SgPWo8W3fV_sYzdJR
 
 #機能一覧
 -ユーザー認証機能
+
 -ユーザー情報管理機能
 -頭痛記録保存機能
 -頭痛記録取得機能
