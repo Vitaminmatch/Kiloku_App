@@ -11,9 +11,19 @@ https://headache-tracker-app.vercel.app/dashboard
 ## 使用技術
 https://docs.google.com/spreadsheets/d/1tH8EW9ZaqwOhG7cyJ-LCVs0SgPWo8W3fV_sYzdJRtAo/edit?usp=sharing
 
-- 本文
 詳細設計時のワイヤーフレーム、ER図、ワークフロー図の画像はdocs ディレクトリに格納しています。
 こちらから[アクセス](https://github.com/Vitaminmatch/Kiloku_App/tree/main/docs)
+
+- フロントエンドのUI構築　React
+- 型安全なコード記述　TypeScript
+- 開発環境・ビルドツール　Vite：
+- スタイリング・デザイン　Tailwind CSS
+- データベース管理　Supabase
+- デプロイ・ホスティング　Vercel
+- ブラウザでのエラー確認・動作確認　DevTools
+- CI/CDの自動化　GitHub Actions
+- プロンプト設計に使用　ChatGPT
+- アプリ生成・データベース構築に使用　Bolt.new
 ## 機能一覧
 
 -ユーザー認証機能
