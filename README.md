@@ -26,7 +26,8 @@ https://docs.google.com/spreadsheets/d/1tH8EW9ZaqwOhG7cyJ-LCVs0SgPWo8W3fV_sYzdJR
 - アプリ生成・データベース構築に使用　Bolt.new
 ## 機能一覧
 
--ユーザー認証機能
+-ユーザー認証機能（メールアドレスとパスワード）
+  
 
 -ユーザー情報管理機能
 
