@@ -44,6 +44,8 @@ https://docs.google.com/spreadsheets/d/1tH8EW9ZaqwOhG7cyJ-LCVs0SgPWo8W3fV_sYzdJR
 -頭痛発生パターン可視化機能
 
 ##テスト・修正の設計及び実施書
+
 ##アプリの改善案
+
 ##備考
 [Github Acitionsの実行結果はこちら](https://github.com/Vitaminmatch/Headache-Tracker-App/actions/runs/48563415002/job/149211562952)
