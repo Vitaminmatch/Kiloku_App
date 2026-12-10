@@ -48,5 +48,6 @@ https://docs.google.com/spreadsheets/d/1tH8EW9ZaqwOhG7cyJ-LCVs0SgPWo8W3fV_sYzdJR
 
 ##アプリの改善案
 [こちらを参照](https://docs.google.com/spreadsheets/d/18CU7L_RHvCahTvSmxpdP1hwRaVTqBbB1RNJ3DjYep-w/edit?gid=0#gid=0)
+
 ##備考
-[Github Acitionsの実行結果はこちら](https://github.com/Vitaminmatch/Headache-Tracker-App/actions/runs/48563415002/job/149211562952)
+[Github Acitionsの実行結果はこちら](https://github.com/Vitaminmatch/Headache-Tracker-App/actions)
