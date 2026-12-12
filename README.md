@@ -9,8 +9,6 @@
 ## サイトURL
 https://bolt.new/~/sb1-8zoyb5pk
 ## 使用技術
-https://docs.google.com/spreadsheets/d/1tH8EW9ZaqwOhG7cyJ-LCVs0SgPWo8W3fV_sYzdJRtAo/edit?usp=sharing
-
 詳細設計時のワイヤーフレーム、ER図、ワークフロー図の画像はdocs ディレクトリに格納しています。
 こちらから[アクセス](https://github.com/Vitaminmatch/Kiloku_App/tree/main/docs)
 
