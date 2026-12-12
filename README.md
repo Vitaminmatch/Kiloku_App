@@ -40,11 +40,11 @@ https://bolt.new/~/sb1-8zoyb5pk
 
 - 頭痛発生パターン可視化機能
 
-##テスト・修正の設計及び実施書
+## テスト・修正の設計及び実施書
 [こちらを参照](https://docs.google.com/spreadsheets/d/1ON8X9nhEvgxXhrJFx-AJwVj1VsARt2m2fqul7OIMEvs/edit?gid=0#gid=0)
 
-##アプリの改善案
+## アプリの改善案
 [こちらを参照](https://docs.google.com/spreadsheets/d/18CU7L_RHvCahTvSmxpdP1hwRaVTqBbB1RNJ3DjYep-w/edit?gid=0#gid=0)
 
-##備考
+## 備考
 [Github Acitionsの実行結果はこちら](https://github.com/Vitaminmatch/Headache-Tracker-App/actions)
