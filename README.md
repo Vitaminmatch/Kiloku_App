@@ -1,4 +1,4 @@
-## https://github.com/Vitaminmatch/Kiloku_App
+## https://github.com/Vitaminmatch/Headache-Tracker-App
 ## アプリ概要
 頭痛で悩んでいる人が自分の頭痛パターンを把握するためのアプリ
 ## 設計ドキュメント
