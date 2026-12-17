@@ -9,6 +9,11 @@
 
 ## サイトURL
 https://bolt.new/~/sb1-8zoyb5pk
+
+## サイトの使い方
+頭痛が起こるパターンを可視化を目的とした記録アプリです。
+リアルタイムですばやく記録できるよう、選択式になっています。
+
 ## 使用技術
 詳細設計時のワイヤーフレーム、ER図、ワークフロー図の画像はdocs ディレクトリに格納しています。
 こちらから[アクセス](https://github.com/Vitaminmatch/Kiloku_App/tree/main/docs)
