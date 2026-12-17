@@ -8,7 +8,7 @@
 
 
 ## サイトURL
-https://bolt.new/~/sb1-8zoyb5pk
+https://headache-tracker-app-so4y.bolt.host
 
 ## サイトの使い方
 頭痛が起こるパターンを可視化を目的とした記録アプリです。
